@@ -10,6 +10,12 @@ ML is a field of Computer Science that uses Statistical techniques to give compu
 ## AI vs ML vs DL  
 The big thing is AI then, Ml is a subset of AI, & DL is a subset of ML 
 
+```mermaid
+graph TD
+    A[Artificial Intelligence] --> B[Machine Learning]
+    B --> C[Deep Learning]
+```
+
 ### AI 
  In starting phase it works on pattern recognition(Symbolic AI), like it grab all the knowledge of chess by the experts and then make a bot for the chess board 
 
@@ -34,6 +40,7 @@ Before regression let's talk about Data -> Two types of data
 - Dimensnality Reduction: It works on PCA algorithm and basically it extracts features 
 eg- You are creating an algorithm for house price prediction based on no. of rooms and no. of washrooms so "Dimensnality" extracts its's features and convert it into only squarefeet 
 Dimensnality Reduction is also works on "Visualization" let's suppose we have data in 100 dimensions but we only have 3 dimensions for plot so in this  condition, dimensnality reduction can reduce the dimensions and make it into 2 or 3 dimensions  
+
 eg- The MNIST database (Modified National Institute of Standards and Technology database) is a classic benchmark dataset of 70,000 grayscale handwritten digit images (0 through 9).
 - Anomly Detection : Detects Outliers and remove it from system 
 - AssociationRule Based Learning
@@ -45,3 +52,24 @@ eg-  Let's take an example of google photos in the google photos, It automatical
 4. Reinforcement Learning : In this we don't have i/p and o/p it learns from scracth just like human 
 It works on reward based just like a dog, if the dog is barking then we were punishing & if the dog is not barking we were giving choclates and gives reward
 
+
+# Batch Machine Learning 
+
+## Batch/Offline ML 
+You take up your entire data and trained on your ML Model on offline system and once your model is trained then you deployed on server 
+
+## The Problem with Batch Learning 
+You have to retrain your model again and again and put it on server as well 
+
+### Disadvantages of Machine Learning
+1. Lots of data
+2. Hardware Limitation
+3. Availability 
+
+# Online Machine Learning
+In this concept once a model is deployed to the server after the deployment we can also train it dynamically by new data 
+
+## When to use Online Machine Learning 
+1. Where is a concept drift
+2. Cost Effective 
+3. Faster Solution 
