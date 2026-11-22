@@ -107,7 +107,7 @@ eg- Discover patterns
 - May not have explicit model form 
 - Storing training data generally requires more storage 
 
-*AppliCtions of Ml*
+*Applications of Ml*
 - Retail : Amazon/Big Bazaaar
 - Banking and Finance
 - Transport : OLA
