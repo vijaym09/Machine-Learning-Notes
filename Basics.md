@@ -43,7 +43,7 @@ Dimensnality Reduction is also works on "Visualization" let's suppose we have da
 
 eg- The MNIST database (Modified National Institute of Standards and Technology database) is a classic benchmark dataset of 70,000 grayscale handwritten digit images (0 through 9).
 - Anomly Detection : Detects Outliers and remove it from system 
-- AssociationRule Based Learning
+- Association Rule Based Learning
 eg- Beer and Diapers: The Impossible Correlation
 
 3. Semisupervised Learning
@@ -73,3 +73,79 @@ In this concept once a model is deployed to the server after the deployment we c
 1. Where is a concept drift
 2. Cost Effective 
 3. Faster Solution 
+
+## Instance Vs Model Based Learning
+
+### Instance Based Learning 
+There is no concept of training and learning in Instance Based 
+learning, It only holds the data and whenver comes new points, it reacts according to new point(KNN)
+
+### Model Based Laarning 
+When we gave data point to the model firstly it understands the behaviour of data points by drawing an mathematical function(It learns and trains on the data)
+Basically it understands the behaviour of the data points and based on the behaviour when the new points come it predict the result/output and after that if you don't have data points then it will give output based on such behaviour 
+eg-  Linear Regression, Logistic Regression   
+
+### Differnces b/w Model Based Learning and Instance Based Learning
+*Model Based Learning*
+- Prepare the data for model training(Preprocessing the data)
+- Train model from training data to estimate model parameters
+eg- Discover patterns 
+- Store the model in suitable form 
+- Generalize the rules in form of model, even before scoring instance in seen
+- Ppredict for unseen scoring instance using model
+- Can throw away input/training data after model training
+- Requires a known model form
+- Storing models generally requires less storage
+
+*Instance Based Learning*
+- Prepare the data for model training(Preprocessing the data), No Difference
+- Do not train model
+- There is no model to store
+- No generalization before scoring, only generalize for each scoring instance individually as and when seen 
+- Prerdict for unseen scoring instance using  training data directly 
+- Input/training data must be kept since each query uses part or full set of training observations 
+- May not have explicit model form 
+- Storing training data generally requires more storage 
+
+*AppliCtions of Ml*
+- Retail : Amazon/Big Bazaaar
+- Banking and Finance
+- Transport : OLA
+- Manufacturiing : Tesla 
+eg- Predictive Maintanance
+- Consumer Internet : Twitter
+
+## Machine Learning Life Cycle
+It is a kind of guideline by which we can make our own effecient model
+1. Frame the problem : In this we decide what is the problem, cost, how will look end-to-end project, algorithm, which model use 
+
+2. Gathering Data : How we gather data ?
+Data is in the form of -
+- CSV : If your data are in the form of csv file then it is easy to use  
+- API : In multiple cases API's have data, we write python code for fetch the data from API's 
+- Web Scrapping : Multiple websites have data and we fetch the data by web scrapping
+- Database : Data is in DB we cannot run our model in DB's data because it is a running data there will be chances of mistake so for this we create *Data WareHouse*, We use ETL (Extract Transform Load) and fetch the data 
+
+3. Data preprocessing : When we fetch the data from multiple sources, it is not clean, dirty data cannot gives effecient or better result 
+- Remove Duplicates
+- Remove Missing values
+- Outliers
+- Standardization
+
+4. Exploratory Data Analytics(EDA) : To study between input and output of the data, extract behaviour 
+eg- Graph  plotting
+- Visualization
+- Univariate Analysis/Biavariate/Multivariate Analysis 
+- Outliers Detection 
+
+5. Feature Engineering & Selection : To create new columns for your own analysis
+selection : To selecet essential features only from multipple features 
+
+6. Model training Evaluation & Selection 
+
+7. Model Deployment 
+
+8. Testing : Beta Testing 
+eg- A/B Testing 
+
+9. Optimize 
