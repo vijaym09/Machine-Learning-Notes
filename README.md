@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://placehold.co/1200x300/0d1117/58a6ff?text=100+Days+of+Machine+Learning" width="100%" />
 </p>
+
 # 100 Days of Machine Learning – CampusX
 
 I'm following the **100 Days of Machine Learning** playlist by CampusX to learn Machine Learning from scratch and develop a strong understanding of ML concepts, algorithms, mathematics, and practical implementation.
@@ -61,7 +62,10 @@ Machine-Learning-Notes/
 │
 ├── README.md
 ├── Basics/
+├── Tensors/
+├── Anaconda
 ├── Data-Analysis/
 ├── Machine-Learning-Algorithms/
 ├── Projects/
 └── Notes/
+
